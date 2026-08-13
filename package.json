@@ -1,0 +1,25 @@
+{
+  "name": "nodeaula",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "module",
+    "url": "git+https://github.com/Brunadocarmo/NodeAula.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Brunadocarmo/NodeAula/issues"
+  },
+  "homepage": "https://github.com/Brunadocarmo/NodeAula#readme",
+  "dependencies": {
+    "pg": "^8.23.0",
+    "prompt-sync": "^4.2.0"
+  }
+}
